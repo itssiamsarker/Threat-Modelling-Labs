@@ -113,6 +113,7 @@ Student <br> Department of Cyber Security Engineering <br>
 University of Frontier Technology, Bangladesh (UFTB)
 
 - GitHub: [@itssiamsarker](https://github.com/itssiamsarker)
+- LinkedIn: [@Abdullah Ibn Hasan](https://www.linkedin.com/in/abdsiam/)
 
 Interested in Cybersecurity, Threat Modelling, Security Operations, Linux, SIEM, and Security Engineering.
 
