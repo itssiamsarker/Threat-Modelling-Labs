@@ -1,8 +1,8 @@
 # Threat Modelling & Security Monitoring Labs
 
-\<p align="center">   \<strong>A Practical Cybersecurity Engineering Lab Portfolio\</strong>   \<br>   Threat Modelling • Security Monitoring • Log Analysis • SIEM \</p>
+<p align="center">   <strong>A Practical Cybersecurity Engineering Lab Portfolio</strong>   <br>   Threat Modelling • Security Monitoring • Log Analysis • SIEM </p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Domain-Cybersecurity-00A86B?style=for-the-badge](https://img.shields.io/badge/Domain-Cybersecurity-00A86B?style=for-the-badge)" alt="Cybersecurity">   \<img src="[https://img.shields.io/badge/Course-SEC%20204-1F6FEB?style=for-the-badge](https://img.shields.io/badge/Course-SEC%20204-1F6FEB?style=for-the-badge)" alt="SEC 204">   \<img src="[https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge\&logo=github)" alt="GitHub">   \<img src="[https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)" alt="Active"> \</p>
+<p align="center">   <img src="[https://img.shields.io/badge/Domain-Cybersecurity-00A86B?style=for-the-badge](https://img.shields.io/badge/Domain-Cybersecurity-00A86B?style=for-the-badge)" alt="Cybersecurity">   <img src="[https://img.shields.io/badge/Course-SEC%20204-1F6FEB?style=for-the-badge](https://img.shields.io/badge/Course-SEC%20204-1F6FEB?style=for-the-badge)" alt="SEC 204">   <img src="[https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge\&logo=github)" alt="GitHub">   <img src="[https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)" alt="Active"> </p>
 
 ---
 
