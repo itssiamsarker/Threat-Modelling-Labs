@@ -1,6 +1,6 @@
-# Threat Modelling & Security Monitoring Labs
+<H1 align="center"> #  Threat Modelling & Security Monitoring Labs </H1>
 
-<p align="center">   <strong>A Practical Cybersecurity Engineering Lab Portfolio</strong>   <br>   Threat Modelling • Security Monitoring • Log Analysis • SIEM </p>
+<p align="center">   <strong>A Practical Cybersecurity Engineering Lab Portfolio</strong>   <br>   Threat Modelling • Security Monitoring • Log Analysis • SIEM
 
 ---
 
