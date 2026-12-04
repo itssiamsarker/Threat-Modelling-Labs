@@ -109,7 +109,7 @@ Threat-Modelling-Labs/
 
 **Md. Abdullah Ibn Hasan**
 
-Cyber Security Engineering Student
+Student <br> Department of Cyber Security Engineering <br>
 University of Frontier Technology, Bangladesh (UFTB)
 
 - GitHub: [@itssiamsarker](https://github.com/itssiamsarker)
