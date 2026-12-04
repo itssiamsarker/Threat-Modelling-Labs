@@ -2,8 +2,6 @@
 
 <p align="center">   <strong>A Practical Cybersecurity Engineering Lab Portfolio</strong>   <br>   Threat Modelling • Security Monitoring • Log Analysis • SIEM </p>
 
-<p align="center">   <img src="[https://img.shields.io/badge/Domain-Cybersecurity-00A86B?style=for-the-badge](https://img.shields.io/badge/Domain-Cybersecurity-00A86B?style=for-the-badge)" alt="Cybersecurity">   <img src="[https://img.shields.io/badge/Course-SEC%20204-1F6FEB?style=for-the-badge](https://img.shields.io/badge/Course-SEC%20204-1F6FEB?style=for-the-badge)" alt="SEC 204">   <img src="[https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge\&logo=github)" alt="GitHub">   <img src="[https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)" alt="Active"> </p>
-
 ---
 
 ## Overview
@@ -132,9 +130,3 @@ This repository is intended to serve as:
 This repository is intended for educational and academic purposes only. All security analysis and testing activities should be performed in authorized lab environments or on systems for which permission has been granted.
 
 ---
-
-\<p align="center">
-&#x20; \<strong>Learn • Analyze • Secure\</strong>
-&#x20; \<br>
-&#x20; \<sub>Building practical cybersecurity skills, one lab at a time.\</sub>
-\</p>
